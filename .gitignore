@@ -1,0 +1,15 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw downloaded datasets (auto-downloaded on demand)
+data/
+
+# Virtual environments & OS files
+.venv/
+venv/
+.DS_Store
+Thumbs.db
